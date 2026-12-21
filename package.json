@@ -1,0 +1,27 @@
+{
+  "name": "cypress-ecommerce-automation",
+  "version": "0.1.0",
+  "description": "Risk-based end-to-end test automation for an e-commerce application using Cypress and JavaScript.",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brunobenitte/cypress-ecommerce-automation.git"
+  },
+  "keywords": [],
+  "author": "Bruno Benitte",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/brunobenitte/cypress-ecommerce-automation/issues"
+  },
+  "homepage": "https://github.com/brunobenitte/cypress-ecommerce-automation#readme",
+  "private": true,
+  "devDependencies": {
+    "cypress": "^16.6.0"
+  }
+}
